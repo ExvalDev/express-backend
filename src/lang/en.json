@@ -1,0 +1,39 @@
+{
+  "PROFILE": {
+    "NAME_REQUIRED": "Name field is required.",
+    "EMAIL_ALREADY_IN_USE": "This email address is already in use.",
+    "NOT_FOUND": "Profile not found.",
+    "NO_ACCESS": "You do not have access to this resource.",
+    "NOT_ALLOWED_TO_ASSIGN": "Profile is not allowed to be assigned to the event.",
+    "ASSIGNED_TO_EVENT": "Profile successfully assigned to the event.",
+    "ASSIGNMENT_NOT_FOUND": "Assignment not found.",
+    "FETCH_SUCCESS": "Profiles successfully retrieved."
+  },
+  "AUTHENTICATION": {
+    "SESSION_NOT_FOUND": "Session not found.",
+    "PASSWORD_RRQUIRED": "Password is required.",
+    "LOGIN_SUCCESS": "User successfully logged in.",
+    "EMAIL_REQUIRED": "E-Mail ist erforderlich.",
+    "EMAIL_AND_PASSWORD_REQUIRED": "Email and password are required.",
+    "FAILED_PROFILE_NOT_FOUND": "Authentication failed. User not found.",
+    "FAILED_WRONG_PASSWORD": "Authentication failed. Incorrect password.",
+    "REFRESH_TOKEN_REQUIRED": "Refresh token is required.",
+    "REFRESH_TOKEN_INVALID": "Invalid refresh token.",
+    "TOKEN_REFRESHED": "Token successfully refreshed.",
+    "NO_ACCESS_TOKEN": "Unauthorized: No access token provided.",
+    "TOKEN_INVALID": "Unauthorized: Invalid token.",
+    "LOGOUT_SUCCESS": "Successfully logged out.",
+    "RESET_LINK_SENT": "Password reset link has been sent.",
+    "TOKEN_MISMATCH": "Unauthorized: Token mismatch.",
+    "PASSWORD_RESET_SUCCESS": "Password successfully reset.",
+    "MAGICLINK_CREATED": "Magic link successfully created.",
+    "TOKEN_REQUIRED": "Token is required.",
+    "MAGIK_LINK_EXPIRED": "Invalid or expired magic link.",
+    "MAGIC_LINK_ID_REQUIRED": "Magic link ID is required.",
+    "MAGIC_LINK_NOT_VERIFIED": "Magic link not verified."
+  },
+  "MAIL": {
+    "SUBJECT_REGISTER": "Thank you for registering with {{appName}}.",
+    "SUBJECT_LOGIN": "Sign in to {{appName}}"
+  }
+}

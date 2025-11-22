@@ -1,0 +1,59 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+package-lock.json
+yarn.lock
+.pnpm-store/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Logs
+logs/
+*.log
+*.log.*
+log.txt
+
+# Runtime data
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage
+coverage/
+.nyc_output/
+
+# Build / Dist
+dist/
+build/
+.tmp/
+.temp/
+
+# Cache
+.cache/
+.eslintcache
+.parcel-cache/
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# TypeScript (if used)
+*.tsbuildinfo
+tsconfig.tsbuildinfo
+
+# Temporary files
+*.swp
+*.swo
+*.tmp
+
+# Optional: Express uploads folder
+public/

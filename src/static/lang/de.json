@@ -1,0 +1,6 @@
+{
+  "verifying": "Ihr Konto wird überprüft...",
+  "verified": "Ihr Konto wurde verifiziert!",
+  "noToken": "Kein Token in der URL angegeben.",
+  "verificationFailed": "Überprüfung fehlgeschlagen. Bitte versuchen Sie es erneut."
+}

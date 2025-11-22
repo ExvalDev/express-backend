@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <style>
+      body {
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        background-color: #f4f4f4;
+        margin: 0;
+        padding: 0;
+      }
+      .container {
+        background-color: #ffffff;
+        width: 100%;
+        max-width: 600px;
+        margin: 20px auto;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+      }
+      .header {
+        background-color: #000000;
+        color: #ffffff;
+        padding: 10px 20px;
+        text-align: center;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin-bottom: 20px;
+      }
+      .logo {
+        margin-right: 10px;
+      }
+      .content {
+        padding: 20px;
+        text-align: center;
+        line-height: 1.6;
+        color: #333333;
+      }
+      .footer {
+        font-size: 12px;
+        text-align: center;
+        padding: 20px;
+        color: #666;
+        background-color: #f0f0f0;
+      }
+      .button {
+        display: inline-block;
+        padding: 10px 20px;
+        margin: 20px 0;
+        background-color: #000000;
+        color: #ffffff;
+        text-decoration: none;
+        border-radius: 5px;
+      }
+      .copyright {
+        text-align: center;
+        font-size: 11px;
+        color: #888;
+        margin-top: 20px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="header">
+        <img
+          src="https://3sixfive.app/images/Logo.png"
+          alt="{{appName}} Logo"
+          width="50"
+          class="logo" />
+        <h1>Willkommen bei {{appName}}!</h1>
+      </div>
+      <div class="content">
+        <p>Hallo,</p>
+        <p>
+          Vielen Dank, dass Sie sich bei uns angemeldet haben. Wir sind
+          begeistert, Sie an Bord zu haben und freuen uns darauf, Sie bei Ihren
+          ersten Schritten zu unterstützen. Nachstehend finden Sie Ihre
+          Anmeldedaten:
+        </p>
+        <p><strong>Email:</strong> {{userEmail}}</p>
+        <a href="{{magicLink}}" class="button">Confirm</a>
+        <p>
+          Wenn Sie Fragen haben oder Hilfe benötigen, wenden Sie sich bitte an
+          unser Support-Team.
+        </p>
+        <p>Willkommen an Bord!</p>
+      </div>
+      <div class="footer">
+        Mit freundlichen Grüßen,<br />
+        Ihr Team bei {{appName}}!
+        <div class="copyright">&copy; 2024 {{appName}}. All rights reserved.</div>
+      </div>
+    </div>
+  </body>
+</html>

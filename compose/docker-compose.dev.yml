@@ -1,0 +1,13 @@
+services:
+  app:
+    env_file: .env.dev
+    ports:
+      - "8000:8000"
+  db:
+    env_file: .env.dev
+    ports:
+      - 127.0.0.1:3306:3306
+  redis:
+    env_file: .env.dev
+    ports:
+      - 6379:6379

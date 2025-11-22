@@ -1,0 +1,6 @@
+{
+  "verifying": "Verifying your account...",
+  "verified": "Your account has been verified!",
+  "noToken": "No token provided in the URL.",
+  "verificationFailed": "Verification failed. Please try again."
+}

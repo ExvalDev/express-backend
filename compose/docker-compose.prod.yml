@@ -1,0 +1,35 @@
+services:
+  traefik:
+    command:
+      - '--log.level=DEBUG'
+      - '--providers.docker=true'
+      - '--providers.docker.exposedbydefault=false'
+      - '--entrypoints.web.address=:80'
+      - '--entrypoints.websecure.address=:443'
+      - '--entrypoints.web.http.redirections.entryPoint.to=websecure'
+      - '--entrypoints.web.http.redirections.entryPoint.scheme=https'
+      - '--certificatesresolvers.resolver.acme.email=mail@blaemmle.de'
+      - '--certificatesresolvers.resolver.acme.storage=/etc/traefik/acme/acme.json'
+      - '--certificatesresolvers.resolver.acme.tlschallenge=true'
+      # - "--certificatesresolvers.resolver.acme.caserver=https://acme-staging-v02.api.letsencrypt.org/directory"
+    volumes:
+      - acme:/etc/traefik/acme/
+    ports:
+      - '443:443'
+  app:
+    env_file: .env.prod
+    labels:
+      - 'traefik.http.routers.app.entrypoints=websecure'
+      - 'traefik.http.routers.app.tls=true'
+      - 'traefik.http.routers.app.tls.certresolver=resolver'
+      - 'traefik.http.routers.app.rule=Host(`3sixfive.app`)'
+  db:
+    env_file: .env.prod
+    ports:
+      - 127.0.0.1:3306:3306
+  redis:
+    env_file: .env.prod
+
+volumes:
+  acme:
+  redis-data:

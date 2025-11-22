@@ -1,0 +1,61 @@
+services:
+  traefik:
+    image: traefik:v2.11
+    command:
+      - "--log.level=INFO"
+      - "--api.dashboard=false"
+      - "--providers.docker=true"
+      - "--providers.docker.exposedbydefault=false"
+      - "--entrypoints.web.address=:80"
+      - "--entrypoints.traefik.address=:8080"
+    restart: always
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock
+    ports:
+      - "80:80"
+      - "8080:8080"
+    labels:
+      - "traefik.enable=true"
+    logging:
+      options:
+        max-size: "10m"
+        max-file: "10"
+  app:
+    container_name: Backend-API
+    build: ../
+    expose:
+      - 3000
+    depends_on:
+      - db
+    volumes:
+      - logs_volume:/usr/src/app/logs
+    labels:
+      - "traefik.enable=true"
+      - "traefik.http.services.app.loadbalancer.server.port=3000"
+      - "traefik.http.routers.app.priority=1"
+      - "traefik.http.routers.app.entrypoints=web"
+      - "traefik.http.routers.app.rule=PathPrefix(`/`)"
+
+  db:
+    container_name: Backend-DB
+    image: mysql:8.0
+    restart: always
+    expose:
+      - 3306
+    volumes:
+      - db-data:/var/lib/mysql
+
+  redis:
+    container_name: Backend-REDIS
+    image: redis:7
+    restart: always
+    expose:
+      - 6379
+    volumes:
+      - redis-data:/data
+
+volumes:
+  db-data:
+  logs_volume:
+    driver: local
+  redis-data:
